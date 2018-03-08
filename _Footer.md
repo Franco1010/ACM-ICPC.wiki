@@ -1,1 +1,0 @@
-Snippets taken from "Art of Programming Contest".

@@ -24,3 +24,5 @@ Try to solve more and more problems. The best competitors weren't built in a day
 When practicing, try to simulate the contest environment. Eliminate distractions, work in a team of three if possible, share a single terminal with your team, use the same tools you'll be using at the contest, etc.
 
 The contest is only 5 hours long. That's 15 man hours and 5 computer hours. So try to solve problems individually to get the most out of those 15 man hours. Computer time is very limited, so it should only be used for typing. Do not debug on the computer, print out the code instead and then switch seats with someone who needs the computer.
+
+Snippets taken from "Art of Programming Contest" and "Competitive programming".

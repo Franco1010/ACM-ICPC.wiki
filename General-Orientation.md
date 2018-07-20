@@ -2,9 +2,9 @@ The objective of the contest is straightforward—write programs that solve as m
 
 ## Contest Overview
 
-The East Central North America Regional Programming Contest (ECNA RPC) is run under the auspices of the Association for Computing Machinery International Collegiate Programming Contest (ACM ICPC).
+The Grand Prix of Mexico and Central America is run under the auspices of the Association for Computing Machinery International Collegiate Programming Contest (ACM ICPC).
 
-- ACM ICPC rules apply. They can be found on their website: icpc.baylor.edu. These rules determine who can participate in the regional, among other things.
+- ACM ICPC rules apply. They can be found on their website: [icpc.baylor.edu.](https://icpc.baylor.edu) These rules determine who can participate in the regional, among other things.
 - Winners of the regional contests advance to the Finals. Finals are usually held sometime between February and May immediately following the Regional.
 - Coaches register teams (see Registration topic that follows). By registering a team, the coach is certifying that the individual team members qualify per the ACM ICPC rules. The team coach may be a faculty member or another person (for example, a graduate student who has participated in a prior contest).
 ## Registration and Fee Payment
@@ -38,7 +38,7 @@ You may write your programs in C, C++, or Java. Please ensure that your programs
 
 When your team believes it has completed a program that solves the problem as specified, your team is to submit the program to the judges. The judges will compile the program and run it against confidential tests that the judges have prepared. If your program behaves as expected in every case, you will receive notice that your program has been accepted. Congratulations!
 
-Helpful Hint: Each problem will include some test data and corresponding expected output in the specification. The test data included with the problem specification are not comprehensive—your team should test your program with both the provided test data and with other tests your team has developed. The tests the judges prepare will certainly be more thorough than the sample(s) provided. However, if your program does not provide the expected output with the provided sample data, it will certainly be rejected—every year, the judges get several submissions that fail with the sample data. This can be avoided by ensuring that your team uses the sample data as part of the test plan.
+***Helpful Hint:*** Each problem will include some test data and corresponding expected output in the specification. The test data included with the problem specification are not comprehensive—your team should test your program with both the provided test data and with other tests your team has developed. The tests the judges prepare will certainly be more thorough than the sample(s) provided. However, if your program does not provide the expected output with the provided sample data, it will certainly be rejected—every year, the judges get several submissions that fail with the sample data. This can be avoided by ensuring that your team uses the sample data as part of the test plan.
 
 If your program is not accepted, you will receive one of the following five messages:
 
@@ -59,9 +59,9 @@ Between teams that have solved the same number of problems, rankings are determi
 
 Your team can be disqualified for behavior adverse to the contest. Some reasons for disqualification would be:
 
-Attempting to compromise the contest environment
-Using prohibited materials (machine-readable material, other computing devices, external network connections)
-Talking with people other than your teammates or contest staff
-Interfering with contest equipment, other teams, or contest staff
-Behaviour that distracts or interferes with the work of other teams
+- Attempting to compromise the contest environment
+- Using prohibited materials (machine-readable material, other computing devices, external network connections)
+- Talking with people other than your teammates or contest staff
+- Interfering with contest equipment, other teams, or contest staff
+- Behaviour that distracts or interferes with the work of other teams
 Disqualifications will be reported to ICPC Headquarters and further disciplinary action may also be taken. Disciplinary actions may include suspension of further participation in the ICPC by the student(s), team(s), or school in question for a period of time.

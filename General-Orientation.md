@@ -27,7 +27,7 @@ At the contest, you will be provided with 1 terminal and 3 printed copies of the
 - Kleenex (tissues come in handy when cleaning greasy hands or wiping away tears of defeat)
 - Books, manuals, dictionaries (you will not have access to the Internet)
 - Printed code (such as libraries or previously solved solutions)
-- Your team is permitted to bring human-readable resource materials (reference books, textbooks, code listings, printed, or written notes), blank paper, pencils and pens, and “lucky totems” if desired. There are no restrictions on the printed or written materials you may bring to the regional contest. (Note that the World Finals permits only a team-compiled notebook to be used for reference.)
+Your team is permitted to bring human-readable resource materials (reference books, textbooks, code listings, printed, or written notes), blank paper, pencils and pens, and “lucky totems” if desired. There are no restrictions on the printed or written materials you may bring to the regional contest. (Note that the World Finals permits only a team-compiled notebook to be used for reference.)
 
 You are not permitted to bring any electronic computing or communication devices or machine-readable material to the contest. This means no floppies/CDs/DVDs, USB devices, computers of any kind (desk, laptop, or tablet), mobile phones, PDAs, or calculators (including calculator watches -- use xcalc on the computer instead). Please leave these devices at home or locked in your car. Medical devices are naturally allowed, as are non-computing dictionary/translation devices.
 

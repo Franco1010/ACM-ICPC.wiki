@@ -1,14 +1,12 @@
 The objective of the contest is straightforward—write programs that solve as many of the problems as you can in the five hours allotted.
 
-The official Website for the East Central North America Region of the ACM International Collegiate Programming Contest is: acm.ashland.edu.
-
 ## Contest Overview
 
 The East Central North America Regional Programming Contest (ECNA RPC) is run under the auspices of the Association for Computing Machinery International Collegiate Programming Contest (ACM ICPC).
 
-ACM ICPC rules apply. They can be found on their website: icpc.baylor.edu. These rules determine who can participate in the regional, among other things.
-Winners of the regional contests advance to the Finals. Finals are usually held sometime between February and May immediately following the Regional.
-Coaches register teams (see Registration topic that follows). By registering a team, the coach is certifying that the individual team members qualify per the ACM ICPC rules. The team coach may be a faculty member or another person (for example, a graduate student who has participated in a prior contest).
+- ACM ICPC rules apply. They can be found on their website: icpc.baylor.edu. These rules determine who can participate in the regional, among other things.
+- Winners of the regional contests advance to the Finals. Finals are usually held sometime between February and May immediately following the Regional.
+- Coaches register teams (see Registration topic that follows). By registering a team, the coach is certifying that the individual team members qualify per the ACM ICPC rules. The team coach may be a faculty member or another person (for example, a graduate student who has participated in a prior contest).
 ## Registration and Fee Payment
 
 Your coach shall add you to a team. After your coach adds you to a team, you shall receive an email message within 2 hours of being added, with instructions on how to add your details to your personal information page. The email message is from "noreply@icpc.baylor.edu", so please watch for it as it may sometimes go to your junk or spam folder. After you add your personal details and click "Save", your registration is complete.
@@ -44,18 +42,18 @@ Helpful Hint: Each problem will include some test data and corresponding expecte
 
 If your program is not accepted, you will receive one of the following five messages:
 
-Not executable: The program failed to compile or link. Did you follow the source code requirements? Did you name your source file correctly?
-Run-time error: The program aborted. Your team will be given the nature of the abort (for example, “Segmentation Fault,”) but no information about the location in the program or data that triggered the problem.
-Time Limit Exceeded: Your program did not terminate within 60 CPU seconds.
-Wrong Answer: Your program produced incorrect output for at least one of the judges’ test cases. No information about the nature of the error is provided.
-Presentation Error: Your program did not follow the output specifications. (Note that this message is no longer returned at the World Finals.)
+- ***Not executable:*** The program failed to compile or link. Did you follow the source code requirements? Did you name your source file correctly?
+- ***Run-time error:*** The program aborted. Your team will be given the nature of the abort (for example, “Segmentation Fault,”) but no information about the location in the program or data that triggered the problem.
+- ***Time Limit Exceeded:*** Your program did not terminate within 60 CPU seconds.
+- ***Wrong Answer:*** Your program produced incorrect output for at least one of the judges’ test cases. No information about the nature of the error is provided.
+- ***Presentation Error:*** Your program did not follow the output specifications. (Note that this message is no longer returned at the World Finals.)
 The judges are only obligated to return the first error seen. For example, do not assume that a “Presentation Error” means that a “Wrong Answer” is not present.
 
 ## Rankings
 
 Teams are ranked first by the total number of problems solved. If your team has solved more than any other at the end of the five hours, your team wins the contest!
 
-Between teams that have solved the same number of problems, rankings are determined by the total time consumed. The time consumed is determined by adding the times for each problem. The time for each problem is determined by taking the time from the start of the contest to the submission time of the accepted solution, then adding a twenty minute penalty for each rejected submission of the problem. The lowest total time ranks highest.
+Between teams that have solved the same number of problems, rankings are determined by the total time consumed. ***The time consumed is determined by adding the times for each problem. The time for each problem is determined by taking the time from the start of the contest to the submission time of the accepted solution, then adding a twenty minute penalty for each rejected submission of the problem.*** The lowest total time ranks highest.
 
 ## Reasons for Disqualification
 

@@ -63,5 +63,6 @@ Your team can be disqualified for behavior adverse to the contest. Some reasons 
 - Using prohibited materials (machine-readable material, other computing devices, external network connections)
 - Talking with people other than your teammates or contest staff
 - Interfering with contest equipment, other teams, or contest staff
-- Behaviour that distracts or interferes with the work of other teams
+- Behaviour that distracts or interferes with the work of other teams. 
+
 Disqualifications will be reported to ICPC Headquarters and further disciplinary action may also be taken. Disciplinary actions may include suspension of further participation in the ICPC by the student(s), team(s), or school in question for a period of time.

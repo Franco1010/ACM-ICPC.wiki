@@ -1,4 +1,4 @@
-General Information
+## General Information
 
 The objective of the contest is straightforward—write programs that solve as many of the problems as you can in the five hours allotted.
 
